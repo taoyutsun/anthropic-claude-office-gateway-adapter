@@ -223,7 +223,6 @@ See:
 - [Architecture](docs/architecture.md)
 - [localhost.run setup](docs/localhost-run.md)
 - [Troubleshooting](docs/troubleshooting.md)
-- [Release checklist](docs/release-checklist.md)
 
 ## License
 

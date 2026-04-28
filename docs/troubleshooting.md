@@ -6,7 +6,7 @@ Check:
 
 - The launcher window is still open or the watchdog is running.
 - The Gateway URL starts with `https://`.
-- The token is `ollama` unless you changed `gatewayToken`.
+- The token matches the value printed by the launcher for this run. By default, `gatewayToken` is `auto`, so the token changes on each launch.
 - The localhost.run tunnel printed a URL.
 - Your firewall or network is not blocking SSH.
 
