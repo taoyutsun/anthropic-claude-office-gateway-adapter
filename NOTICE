@@ -1,0 +1,9 @@
+anthropic-claude-office-gateway-adapter
+Copyright 2026 taoyutsun
+
+This project is an unofficial local gateway adapter for Claude for Office
+Gateway mode. It is not affiliated with or endorsed by Anthropic, Microsoft,
+OpenAI, Ollama, Google, NVIDIA, or localhost.run.
+
+The project is distributed under the Apache License, Version 2.0.
+Redistributions should retain this NOTICE file where required by the license.

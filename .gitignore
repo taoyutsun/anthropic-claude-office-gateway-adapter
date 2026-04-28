@@ -1,0 +1,31 @@
+# Secrets and local auth
+.env
+*.env
+!*.env.example
+auth.json
+*.pem
+*.key
+*.pfx
+
+# Runtime state
+logs/
+*.log
+*.runtime.json
+*.current-gateway.txt
+_Runtime/
+_Logs/
+_Cache/
+_Backups/
+__pycache__/
+*.pyc
+
+# Local tunnel / generated files
+*.generated.json
+localhostrun*.out
+localhostrun*.err
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "anthropic-claude-office-gateway-adapter"
+authors:
+  - name: "taoyutsun"
+date-released: 2026-04-28
+license: "Apache-2.0"
+repository-code: "https://github.com/taoyutsun/anthropic-claude-office-gateway-adapter"
+abstract: "An unofficial local Anthropic-compatible gateway adapter for connecting Claude for Office Gateway mode to Ollama, OpenAI-compatible providers, and an experimental Codex app-server bridge."
